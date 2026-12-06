@@ -1,0 +1,5 @@
+L=eval(input("Enter numbers : "))
+L1=eval(input("Enter numbers : "))
+S=set(L)
+S1=set(L1)
+print( list(S.intersection(S1)))
