@@ -16,7 +16,8 @@ Topics Covered
 - String Manipulation
 - Python Number Problems
 
-Purpose
+Purpose 
+
 The purpose of this repository is to document my learning progress, practise programming concepts, and improve my problem-solving skills.
 
 Language
