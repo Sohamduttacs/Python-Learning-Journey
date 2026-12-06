@@ -5,8 +5,7 @@ Welcome to my Python Learning Journey!
 
 This repository contains Python programs and coding exercises that I have practised while learning Python programming.
 
-Topics Covered
-
+Topics Covered :
 - Python Basics
 - Lists and Sets
 - Functions and Arguments
@@ -16,12 +15,11 @@ Topics Covered
 - String Manipulation
 - Python Number Problems
 
-Purpose 
-
+Purpose :
 The purpose of this repository is to document my learning progress, practise programming concepts, and improve my problem-solving skills.
 
-Language
+Language :
 Python 3
 
-Status
+Status :
 Currently learning and adding new programs.
